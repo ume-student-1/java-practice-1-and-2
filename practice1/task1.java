@@ -4,10 +4,10 @@ public class Task1 {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
 
-        final int CURRENT_YEAR = 2026;
+        final int CURRENT_YEAR = 2026; // хардкод?
 
         int birthYear;
-
+       // не менять
         while (true) {
             System.out.print("год рождения?! ау?!: ");
             birthYear = scanner.nextInt();
